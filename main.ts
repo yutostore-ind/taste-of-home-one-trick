@@ -3,6 +3,9 @@ import { dirname } from "node:path";
 
 const ENTRY =
   "Rendang tastes like home when the coconut milk splits into dark, crackling oil and the beef fries in it for the last 20 minutes — Mum called that sound 'the curry clearing its throat.'";
+// The gate allows at most two hundred characters, so the line is kept
+// comfortably under that ceiling while still naming the dish, the
+// split-oil stage, and the family nickname for its crackle.
 const MAX_CHARS = 200;
 const OUTPUT_PATH = "/output/entry.txt";
 

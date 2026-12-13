@@ -20,6 +20,8 @@ An entry for [make.fun's bounty](https://make.fun/bounty/u-jackxyz72-taste-of-ho
 
 The draft process — 10 candidates, per-criterion scoring against the judge brief, and position-swapped pairwise duels among the top five — picked this line over the runner-up ("Mum's nasi goreng: yesterday's cold rice in a smoking wok, kecap manis drizzled round the hot edge so it caramelises into smoky threads before Dad 'tastes' half the egg.").
 
+At home the pot was never rushed off the stove: once the oil separated, everyone drifted into the kitchen because that crackle meant dinner was nearly ready and the rice had better be on.
+
 ## Entry
 
 - Repository: `yutostore-ind/taste-of-home-one-trick`
